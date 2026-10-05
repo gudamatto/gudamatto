@@ -102,30 +102,30 @@
 
 ## 🎓 Certificações & Formação
 
-| Certificação | Issuer | Status |
-|---|---|---|
-| **DP-900** — Microsoft Certified: Azure Data | Microsoft | ✅ Ativo |
-| **AZ-900** — Microsoft Certified: Azure Fundamentals | Microsoft | ✅ Ativo |
-| **MCSE 70-464** — Microsoft Developing SQL Server | Microsoft | ✅ Ativo |
-| **1Z0-931** — Oracle Autonomous Database | Oracle | ✅ Ativo |
-| **GA3** — Google Analytics | Google | ✅ Ativo |
-| **Gerenciamento de Projeto** | FGV | ✅ Completo |
-| **SCRUM Professional Certified** | SFC | ✅ Ativo |
+| Certificação | Issuer |
+|---|---|
+| **DP-900** — Microsoft Certified: Azure Data | Microsoft |
+| **AZ-900** — Microsoft Certified: Azure Fundamentals | Microsoft |
+| **MCSE 70-464** — Microsoft Developing SQL Server | Microsoft |
+| **1Z0-931** — Oracle Autonomous Database | Oracle |
+| **GA3** — Google Analytics | Google |
+| **Gerenciamento de Projeto** | FGV |
+| **SCRUM Professional Certified** | SFC |
 
 ---
 
 ## 🎯 Áreas de Especialização
 
-| Área | Expertise | Nível |
-|---|---|---|
-| **Engenharia de Dados** | ETL/ELT, pipelines batch/streaming, orquestração | ⭐⭐⭐⭐⭐ |
-| **Arquitetura de Dados** | Design, modelagem, Lakehouse, Data Vault | ⭐⭐⭐⭐⭐ |
-| **Performance & Otimização** | Tuning SQL, indexação, execution plans, query optimization | ⭐⭐⭐⭐⭐ |
-| **Modernização de Plataformas** | Migração Hadoop→Databricks, SAS→Databricks, modernização cloud | ⭐⭐⭐⭐⭐ |
-| **Banco de Dados** | SQL Server, Oracle, PostgreSQL, design, HA/DR | ⭐⭐⭐⭐⭐ |
-| **Cloud Data** | Azure, Google Cloud, AWS | ⭐⭐⭐⭐☆ |
-| **Business Intelligence** | Power BI, Looker Studio, design de dashboards, otimização de modelos | ⭐⭐⭐⭐☆ |
-| **Governança & Compliance** | Open Finance, tributário (SPED, NF-e), qualidade de dados | ⭐⭐⭐⭐☆ |
+| Área | Expertise |
+|---|---|
+| **Engenharia de Dados** | ETL/ELT, pipelines batch/streaming, orquestração |
+| **Arquitetura de Dados** | Design, modelagem, Lakehouse, Data Vault |
+| **Performance & Otimização** | Tuning SQL, indexação, execution plans, query optimization |
+| **Modernização de Plataformas** | Migração Hadoop→Databricks, SAS→Databricks, modernização cloud |
+| **Banco de Dados** | SQL Server, Oracle, PostgreSQL, design, HA/DR |
+| **Cloud Data** | Azure, Google Cloud, AWS |
+| **Business Intelligence** | Power BI, Looker Studio, design de dashboards, otimização de modelos |
+| **Governança & Compliance** | Open Finance, tributário (SPED, NF-e), qualidade de dados |
 
 ---
 
