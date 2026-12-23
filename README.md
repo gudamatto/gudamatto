@@ -48,6 +48,29 @@
 - **Stack:** BigQuery, Cloud Spanner, Dataflow, GCP
 - **Repositório:** [google-gcp](https://github.com/gudamatto/google-gcp)
 
+### 🇧🇷 PULSELOOP-BR — Open Source & Comunidade
+
+**Projeto:** Iniciativa independente de desenvolvimento aberto para smart rings no Android, com localização, melhorias de experiência e recursos adaptados ao público brasileiro.
+
+O PULSELOOP-BR nasceu da iniciativa de transformar uma base tecnológica existente em uma solução mais acessível à comunidade brasileira, incentivando colaboração, compartilhamento de conhecimento e evolução contínua.
+
+**Objetivos e iniciativas:**
+- 🌎 Desenvolvimento aberto e compartilhamento de conhecimento.
+- 🤝 Colaboração com desenvolvedores, entusiastas e usuários da comunidade.
+- 📱 Localização e adaptação da experiência Android para português brasileiro.
+- 🔬 Pesquisa de compatibilidade e integração com smart rings via Bluetooth Low Energy (BLE).
+- 🚀 Melhorias contínuas de interface, funcionalidades e experiência do usuário.
+- 🧪 Testes colaborativos, identificação de problemas e validação em dispositivos reais.
+- 📖 Documentação técnica e transparência no desenvolvimento.
+
+**Tecnologias:** Kotlin, Android, Jetpack Compose, BLE, GitHub Actions.
+
+**Repositório:** [PULSELOOP-BR](https://github.com/gudamatto/pulse-ring-br)
+
+**Filosofia:** Tecnologia evolui melhor quando conhecimento é compartilhado e a comunidade pode participar da construção das soluções.
+
+> Um projeto independente, construído com espírito colaborativo, valorizando a comunidade open source e respeitando os créditos e a licença do projeto original.
+
 ### 🔧 SQL Server - Performance & Tuning
 **Projeto:** Análise, diagnóstico e otimização de performance em SQL Server
 - Scripts de análise administrativa (indexes, locks, execution plans)
@@ -141,10 +164,19 @@
 
 ## 🔗 Portfólio GitHub
 
-- 🧩 [**openfinance_brasil**](https://github.com/gudamatto/openfinance_brasil) — Arquitetura de dados para Open Finance
-- 🧾 [**open_tax**](https://github.com/gudamatto/open_tax) — Lakehouse tributário e compliance
-- 🧪 [**google-gcp**](https://github.com/gudamatto/google-gcp) — Data engineering em Google Cloud
-- 🔧 [**SQLPerformances**](https://github.com/gudamatto/SQLPerformances) — Tuning e otimização SQL Server
+### 🚀 Projetos de Engenharia e Tecnologia
+
+- 🇧🇷 [**PULSELOOP-BR**](https://github.com/gudamatto/pulse-ring-br) — Iniciativa open source e comunitária para smart rings Android.
+- 🧩 [**openfinance_brasil**](https://github.com/gudamatto/openfinance_brasil) — Arquitetura de dados para Open Finance.
+- 🧾 [**open_tax**](https://github.com/gudamatto/open_tax) — Lakehouse tributário e compliance.
+- 🧪 [**google-gcp**](https://github.com/gudamatto/google-gcp) — Engenharia de dados em Google Cloud.
+- 🔧 [**SQLPerformances**](https://github.com/gudamatto/SQLPerformances) — Performance e otimização SQL Server.
+
+### 🤝 Cultura Open Source
+
+Acredito no desenvolvimento colaborativo, na democratização do conhecimento e na construção de soluções que possam evoluir com a participação da comunidade.
+
+Meus projetos pessoais também são espaços de experimentação, compartilhamento técnico e contribuição para o ecossistema de tecnologia.
 
 ---
 
@@ -171,6 +203,12 @@ Sou especialista em **resolver problemas complexos de dados**. Minha experiênci
 - Transformar dados em inteligência para negócio
 - Arquitetar soluções que escalam
 - Mentorizar profissionais de dados
+
+**Desenvolvimento independente e comunidade:**
+
+Além da atuação profissional em dados e arquitetura, mantenho iniciativas próprias de desenvolvimento de software, explorando novas tecnologias e incentivando a colaboração por meio de projetos públicos no GitHub.
+
+Acredito que compartilhar conhecimento, documentar soluções e abrir espaço para contribuições fortalece toda a comunidade tecnológica.
 
 ---
 
